@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<rect width="1200" height="850" fill="#fffdf6"/><path d="M100 0V850" stroke="#ef9a9a" stroke-width="3"/>
+<g stroke="#c6d8ee" stroke-width="2"><path d="M0 105H1200M0 155H1200M0 205H1200M0 255H1200M0 305H1200M0 355H1200M0 405H1200M0 455H1200M0 505H1200M0 555H1200M0 605H1200M0 655H1200M0 705H1200M0 755H1200M0 805H1200"/></g>
+<text x="150" y="85" fill="#315c8c" font-family="Comic Sans MS,cursive" font-size="28">ELECTRICAL ENGINEERING LABORATORY</text>
+<text x="160" y="230" fill="#182f50" font-family="Comic Sans MS,cursive" font-size="49" font-weight="bold">EXPERIMENT NO. 1</text>
+<text x="160" y="330" fill="#182f50" font-family="Comic Sans MS,cursive" font-size="38">VERIFICATION OF</text>
+<text x="160" y="390" fill="#182f50" font-family="Comic Sans MS,cursive" font-size="38">KIRCHHOFF'S LAWS</text>
+<text x="160" y="505" fill="#315c8c" font-family="Comic Sans MS,cursive" font-size="27">Aim: Verify the voltage law in a series loop</text>
+<text x="160" y="555" fill="#315c8c" font-family="Comic Sans MS,cursive" font-size="27">and the current law at a parallel junction.</text>
+<text x="160" y="655" fill="#315c8c" font-family="Comic Sans MS,cursive" font-size="25">Name: __________________________</text>
+<text x="660" y="655" fill="#315c8c" font-family="Comic Sans MS,cursive" font-size="25">Register No.: ______________</text>
+<text x="160" y="710" fill="#315c8c" font-family="Comic Sans MS,cursive" font-size="25">Date: ___________________________</text>
+<rect x="150" y="755" width="900" height="54" rx="8" fill="#fff1d6" stroke="#d49a38" stroke-width="2"/>
+<text x="177" y="790" fill="#80561b" font-family="Arial,sans-serif" font-size="22" font-weight="bold">ILLUSTRATIVE NOTE PAGE • Original drawing • Not a lab record</text>
+</svg>
+
