@@ -1,89 +1,90 @@
-# EXPERIMENT NO. 1 — Verification of Kirchhoff’s Laws
+# EXP-1
 
-![Illustrated experiment title page](title-note.svg)
+## EXPERIMENT NO. 1 — VERIFICATION OF KIRCHHOFF’S LAWS
 
-| Name |  | Register No. |  |
-|---|---|---|---|
-| Date |  | Batch / Section |  |
+### AIM
 
-## AIM
+a. To verify Kirchhoff’s Voltage Law (KVL) for the given series circuit.  
+b. To verify Kirchhoff’s Current Law (KCL) for the given circuit.
 
-1. Verify Kirchhoff’s Voltage Law (KVL) in a series circuit.
-2. Verify Kirchhoff’s Current Law (KCL) at a parallel junction.
+### APPARATUS REQUIRED
 
-## APPARATUS REQUIRED
-
-| S. No. | Component | Range / value | Quantity |
+| S. No. | Components | Range / value | Quantity |
 |---:|---|---|---:|
-| 1 | Resistors | 1 kΩ, 2.2 kΩ, 3.3 kΩ (KVL); 1 kΩ, 2 kΩ, 3 kΩ (KCL) | 6 |
-| 2 | DC voltmeter | 0–30 V | 1 |
-| 3 | DC ammeter | 0–200 mA | 1 |
-| 4 | Regulated DC supply | 0–30 V | 1 |
-| 5 | Breadboard and connecting wires | — | As required |
+| 1 | Resistors | 120 Ω, 180 Ω, 270 Ω (KVL); 120 Ω, 270 Ω, 180 Ω (KCL) | 6 |
+| 2 | Voltmeter (DC) | 0–30 V | 3 |
+| 3 | Ammeter (DC) | 0–200 mA | 3 |
+| 4 | Breadboard | — | 1 |
+| 5 | Regulated power supply | 0–30 V | 1 |
+| 6 | Connecting wires | — | As required |
 
-## THEORY
+### THEORY
 
-**KVL:** The algebraic sum of voltage rises and drops around a closed loop is zero.
+**KVL:** The algebraic sum of the voltage differences around a closed loop is zero.
 
-**KCL:** The total current entering a junction equals the total current leaving it.
+**KCL:** The algebraic sum of currents entering and leaving a node is zero.
 
-## PROCEDURE
+### PROCEDURE
 
-### A. KVL
+#### a. KVL
 
-1. Switch off the supply and set it to zero before wiring the series circuit.
-2. Check the resistor values. Connect the ammeter in series and the voltmeter in parallel with the resistor being measured.
-3. Set the supply to the selected value, switch it on, and record the voltage across each resistor.
-4. Repeat for other supply settings if required. Switch off the supply before changing connections.
+1. Connect the components as shown in the KVL circuit diagram.
+2. Set the regulated power supply to zero and check that the meters are at zero.
+3. Switch on the supply and set it to **12 V**.
+4. Record the voltage across each resistor.
+5. Repeat for other supply settings if required and tabulate the readings.
 
-### B. KCL
+#### b. KCL
 
-1. Switch off the supply and set it to zero before wiring the parallel circuit.
-2. Connect an ammeter in series with each branch and one in series with the source, if available.
-3. Apply the selected supply voltage and record the source and branch currents.
-4. Repeat for other supply settings if required. Switch off the supply before changing connections.
+1. Connect the components as shown in the KCL circuit diagram.
+2. Set the regulated power supply to zero and check that the meters are at zero.
+3. Switch on the supply and set it to **12 V**.
+4. Record the source current and the currents in both parallel branches.
+5. Repeat for other supply settings if required and tabulate the readings.
 
-## CIRCUIT DIAGRAMS
+### CIRCUIT DIAGRAM
 
-### A. KVL series circuit
+#### a. KVL
 
-![KVL worked example circuit](kvl-note.svg)
+Supply: **12 V** · Series resistors: **R₁ = 120 Ω, R₂ = 180 Ω, R₃ = 270 Ω**
 
-### B. KCL parallel circuit
+<!-- KVL circuit image will be added here. -->
 
-![KCL worked example circuit](kcl-note.svg)
+#### b. KCL
 
-## CALCULATIONS
+Supply: **12 V** · Series resistor: **R₁ = 120 Ω** · Parallel branches: **R₂ = 270 Ω, R₃ = 180 Ω**
 
-![KVL and KCL calculation notes](calculation-notes.svg)
+<!-- KCL circuit image will be added here. -->
 
-The pictures show worked examples calculated from the stated resistor values. They are illustrative notes, not photographs of a physical experiment or recorded meter readings. For the KVL example, 12 V is applied to 1 kΩ, 2.2 kΩ, and 3.3 kΩ in series. For the KCL example, 6 V is applied across 1 kΩ, 2 kΩ, and 3 kΩ in parallel.
+### CALCULATION
 
-## OBSERVATION AND TABULATION
+#### a. KVL
 
-Enter your own instrument readings in these tables after performing the experiment.
 
-### A. KVL voltage readings
 
-| S. No. | Supply voltage Vs (V) | V₁ (V) | V₂ (V) | V₃ (V) | Sum of drops (V) |
+#### b. KCL
+
+
+
+### TABULATION
+
+#### a. KVL
+
+| Reading | Supply voltage (V) | V₁₂₀Ω (V) | V₁₈₀Ω (V) | V₂₇₀Ω (V) | Sum of drops (V) |
 |---:|---:|---:|---:|---:|---:|
 | 1 |  |  |  |  |  |
 | 2 |  |  |  |  |  |
 | 3 |  |  |  |  |  |
-| 4 |  |  |  |  |  |
-| 5 |  |  |  |  |  |
 
-### B. KCL current readings
+#### b. KCL
 
-| S. No. | Supply voltage Vs (V) | Source current (mA) | I₁ (mA) | I₂ (mA) | I₃ (mA) | Sum of branch currents (mA) |
-|---:|---:|---:|---:|---:|---:|---:|
-| 1 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 3 |  |  |  |  |  |  |
-| 4 |  |  |  |  |  |  |
-| 5 |  |  |  |  |  |  |
+| Reading | Supply voltage (V) | Source current (mA) | I₂₇₀Ω (mA) | I₁₈₀Ω (mA) | Sum of branch currents (mA) |
+|---:|---:|---:|---:|---:|---:|
+| 1 |  |  |  |  |  |
+| 2 |  |  |  |  |  |
+| 3 |  |  |  |  |  |
 
-## RESULT
+### RESULT
 
-The calculated examples satisfy KVL and KCL for the stated ideal circuit values. Complete the result using your measured readings after carrying out the experiment.
+
 
