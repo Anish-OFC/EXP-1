@@ -9,14 +9,13 @@ b. To verify Kirchhoff’s Current Law (KCL) for the given circuit.
 
 ### APPARATUS REQUIRED
 
-| S. No. | Components | Range / value | Quantity |
-|---:|---|---|---:|
-| 1 | Resistors | 120 Ω, 180 Ω, 270 Ω (KVL); 120 Ω, 270 Ω, 180 Ω (KCL) | 6 |
-| 2 | Voltmeter (DC) | 0–30 V | 3 |
-| 3 | Ammeter (DC) | 0–200 mA | 3 |
-| 4 | Breadboard | — | 1 |
-| 5 | Regulated power supply | 0–30 V | 1 |
-| 6 | Connecting wires | — | As required |
+S. No.    Components                     Range / value                                  Quantity  
+1         Resistor                       120 Ω, 180 Ω, 270 Ω (KVL); 120 Ω, 270 Ω, 180 Ω (KCL)   6  
+2         Voltmeter (DC)                 0–30 V                                          3  
+3         Ammeter (DC)                   0–200 mA                                       3  
+4         Breadboard                     —                                               1  
+5         Regulated power supply         0–30 V                                         1  
+6         Connecting wires               —                                               As required
 
 ### THEORY
 
@@ -70,19 +69,11 @@ Supply: **12 V** · Series resistor: **R₁ = 120 Ω** · Parallel branches: **R
 
 #### a. KVL
 
-| Reading | Supply voltage (V) | V₁₂₀Ω (V) | V₁₈₀Ω (V) | V₂₇₀Ω (V) | Sum of drops (V) |
-|---:|---:|---:|---:|---:|---:|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| 3 |  |  |  |  |  |
+
 
 #### b. KCL
 
-| Reading | Supply voltage (V) | Source current (mA) | I₂₇₀Ω (mA) | I₁₈₀Ω (mA) | Sum of branch currents (mA) |
-|---:|---:|---:|---:|---:|---:|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| 3 |  |  |  |  |  |
+
 
 ### RESULT
 
