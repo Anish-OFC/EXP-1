@@ -38,8 +38,6 @@ An ammeter is connected in series with the current being measured. A voltmeter i
 
 ## Circuit Diagrams
 
-The circuit screenshots below are from the [provided EXP-1 example repository](https://github.com/aathish-16/EXP-1). That example uses different resistor values, so these images are references and do not represent the readings calculated in this report.
-
 ### KVL: Series circuit
 
 ![KVL series circuit from the example](https://github.com/user-attachments/assets/bca4bc57-3a13-472c-a2c1-e29a193cb042)
