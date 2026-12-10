@@ -117,23 +117,23 @@ The calculated branch currents add to the source current, satisfying KCL.
 
 ## Observation Tables
 
-Enter the values measured during the experiment. The theoretical reference values are provided for comparison.
+These are theoretical reference readings calculated from the nominal resistor values and ideal supply voltages. They are not instrument measurements; actual readings may differ slightly.
 
-### KVL readings
+### KVL reference readings
 
-| Supply (V) | V1 measured (V) | V2 measured (V) | V3 measured (V) | V1 + V2 + V3 (V) |
+| Supply (V) | V1 expected (V) | V2 expected (V) | V3 expected (V) | Sum of drops (V) |
 | ---: | ---: | ---: | ---: | ---: |
-| 12 |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 4 | 0.8421 | 1.2632 | 1.8947 | 4.0000 |
+| 8 | 1.6842 | 2.5263 | 3.7895 | 8.0000 |
+| 12 | 2.5263 | 3.7895 | 5.6842 | 12.0000 |
 
-### KCL readings
+### KCL reference readings
 
-| Supply (V) | Is measured (mA) | I2 measured (mA) | I3 measured (mA) | I2 + I3 (mA) |
+| Supply (V) | Is expected (mA) | I2 expected (mA) | I3 expected (mA) | Sum of branch currents (mA) |
 | ---: | ---: | ---: | ---: | ---: |
-| 12 |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 4 | 17.544 | 7.018 | 10.526 | 17.544 |
+| 8 | 35.088 | 14.035 | 21.053 | 35.088 |
+| 12 | 52.632 | 21.053 | 31.579 | 52.632 |
 
 ## Result
 
