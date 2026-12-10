@@ -38,15 +38,17 @@ An ammeter is connected in series with the current being measured. A voltmeter i
 
 ## Circuit Diagrams
 
+The circuit screenshots below are from the [provided EXP-1 example repository](https://github.com/aathish-16/EXP-1). That example uses different resistor values, so these images are references and do not represent the readings calculated in this report.
+
 ### KVL: Series circuit
 
-![KVL series circuit](diagrams/kvl-series.svg)
+![KVL series circuit from the example](https://github.com/user-attachments/assets/bca4bc57-3a13-472c-a2c1-e29a193cb042)
 
 Supply: 12 V. Series resistors: R1 = 120 ohm, R2 = 180 ohm, R3 = 270 ohm. Measure each resistor voltage in parallel.
 
 ### KCL: Parallel branches
 
-![KCL parallel circuit](diagrams/kcl-parallel.svg)
+![KCL parallel circuit from the example](https://github.com/user-attachments/assets/675327fe-4887-4d4a-ba05-34115d49674c)
 
 Supply: 12 V. R1 = 120 ohm is in series with a parallel pair R2 = 270 ohm and R3 = 180 ohm. Measure source current and both branch currents.
 
@@ -69,6 +71,18 @@ Supply: 12 V. R1 = 120 ohm is in series with a parallel pair R2 = 270 ohm and R3
 4. Switch on the supply and set it to 12 V.
 5. Record Is, I2 and I3. Repeat at other approved supply values if required.
 6. Calculate I2 + I3 and compare it with Is.
+
+## Simulation Using Proteus
+
+These example simulation screenshots are embedded from the linked repository; they are not Proteus results for the resistor values used in this report.
+
+### KVL simulation
+
+![KVL Proteus simulation from the example](https://github.com/user-attachments/assets/9c6cb9ad-02ac-4f84-8418-57549cdae48b)
+
+### KCL simulation
+
+![KCL Proteus simulation from the example](https://github.com/user-attachments/assets/78a55267-ce68-412e-9edb-ad28a328e710)
 
 ## Calculations
 
@@ -93,6 +107,8 @@ Series current:
 
 The calculated voltage drops add to the 12 V supply, satisfying KVL.
 
+![KVL calculation example from the linked repository](https://github.com/user-attachments/assets/c258a5ed-b5c5-4b04-b243-6ed330443282)
+
 ### KCL
 
 Equivalent parallel resistance:
@@ -115,6 +131,8 @@ Total resistance and source current:
 
 The calculated branch currents add to the source current, satisfying KCL.
 
+![KCL calculation example from the linked repository](https://github.com/user-attachments/assets/dcf865a5-005b-4b1e-90bc-001f8a12b4f9)
+
 ## Observation Tables
 
 These are theoretical reference readings calculated from the nominal resistor values and ideal supply voltages. They are not instrument measurements; actual readings may differ slightly.
@@ -127,6 +145,10 @@ These are theoretical reference readings calculated from the nominal resistor va
 | 8 | 1.6842 | 2.5263 | 3.7895 | 8.0000 |
 | 12 | 2.5263 | 3.7895 | 5.6842 | 12.0000 |
 
+The next screenshot shows readings from the linked example repository, not measurements for the resistor values above.
+
+![KVL observation readings from the example](https://github.com/user-attachments/assets/36bc0e99-6b8c-4306-814e-174eff596f1e)
+
 ### KCL reference readings
 
 | Supply (V) | Is expected (mA) | I2 expected (mA) | I3 expected (mA) | Sum of branch currents (mA) |
@@ -134,6 +156,8 @@ These are theoretical reference readings calculated from the nominal resistor va
 | 4 | 17.544 | 7.018 | 10.526 | 17.544 |
 | 8 | 35.088 | 14.035 | 21.053 | 35.088 |
 | 12 | 52.632 | 21.053 | 31.579 | 52.632 |
+
+![KCL observation readings from the example](https://github.com/user-attachments/assets/a418f41a-c792-423e-adaf-c85556929732)
 
 ## Result
 
